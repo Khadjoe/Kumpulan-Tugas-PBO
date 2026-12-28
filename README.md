@@ -1,6 +1,6 @@
 # Kumpulan Tugas PBO
 
-Kumpulan tugas mata kuliah Pemrograman Berorientasi Objek (PBO) pakai Java yang dikumpulin dalam satu repo.
+Kumpulan tugas mata kuliah Pemrograman Berorientasi Objek (PBO) 
 
 - **Nama:** Mika Khairan Djubikit
 - **NIM:** F1D02310075
@@ -19,13 +19,5 @@ Kumpulan tugas mata kuliah Pemrograman Berorientasi Objek (PBO) pakai Java yang 
 
 Masing-masing folder sudah berisi kode sumber Java, dan untuk folder `TugasPBB`, `TugasGUI`, serta `TugasThread` juga sudah dilengkapi `README.md`.
 
-## Cara Jalankan
-
-Masuk ke folder tugas yang mau dicoba, lalu compile dan jalankan file `main`-nya:
-
-```bash
-javac *.java
-java NamaKelasMain
-```
 
 Khusus untuk `TugasThread`, cek catatan di [TugasThread/README.md](./TugasThread/README.md) karena perlu import database `db_toko_pokemon.sql` terlebih dahulu.
